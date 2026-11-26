@@ -3,3 +3,4 @@ output/*
 a.out
 .cph
 .bin
+/*.bin
